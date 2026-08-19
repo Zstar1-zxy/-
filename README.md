@@ -1,5 +1,5 @@
 # 拒绝"一分钟真男人"！YouTube ReVanced 终极救活指南 (V2优化版)
-
+https://zstarone.hashnode.dev/youtube-revanced-v2也可去这个网址参考（有图）
 > 关于翻墙上网遇到的问题的一些折腾解决方案
 
 ## 案发现场：你是不是也遇到了这个"一秒功退"的画面？
