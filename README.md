@@ -1,5 +1,5 @@
 # YouTube观看一分钟就卡着不动？Revanced Manager打补丁五分钟修复
-https://zstarone.hashnode.dev/youtube-revanced-v2       也可去这个网址参考（有图）
+https://blog.zstarone.cc/posts/youtube-revanced-gmscore-spoof-video-streams-v2/   也可去这个网址看（有图）
 > 关于翻墙上网遇到的问题的一些折腾解决方案
 
 ## 案发现场：你是不是也遇到了这个"一秒功退"的画面？
