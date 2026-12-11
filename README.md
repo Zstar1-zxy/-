@@ -3,9 +3,9 @@ https://blog.zstarone.cc/posts/youtube-revanced-gmscore-spoof-video-streams-v2/ 
 
 ## 案发现场：你是不是也遇到了这个"一秒功退"的画面？
 
-每次看视频正起劲，进度条一分钟不到，画面就戛然而止，弹出充值会员的窗口。
+每次看视频正起劲，进度条一分钟不到，画面就突然停住，怎么点都不继续播放。
 
-这不是你的错，也不是家里的 WiFi 不行，是 Google 最新一轮针对第三方客户端的强制降级手段，直接把广告和会员捆绑到了一起。
+这不是你的错，也不是家里的 WiFi 不行，而是 YouTube 针对第三方客户端的兼容性策略变化，导致视频流在一分钟左右中断。
 
 本指南将手把手带你用最新的补丁工具，把"阵亡"的 YouTube 重新救活。
 
@@ -74,5 +74,4 @@ https://blog.zstarone.cc/posts/youtube-revanced-gmscore-spoof-video-streams-v2/ 
 
 Google 和 ReVanced 之间的攻防是长期拉锯战。如果本篇教程失效，大概率是版本更新导致适配问题，建议关注开发者仓库的最新 issues。
 
-如遇到无法登录 / 闪退等问题，欢迎在本仓库提交 [Issue](../../issues) 反馈。# -
-关于翻墙上网遇到的问题的一些折腾解决方案
+如遇到无法登录 / 闪退等问题，欢迎在本仓库提交 [Issue](../../issues) 反馈。
