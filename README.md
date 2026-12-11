@@ -1,11 +1,13 @@
 # YouTube观看一分钟就卡着不动？Revanced Manager打补丁五分钟修复
-https://blog.zstarone.cc/posts/youtube-revanced-gmscore-spoof-video-streams-v2/   也可去这个网址看（有图）
+https://blog.zstarone.cc/posts/youtube-revanced-gmscore-spoof-video-streams-v2/   也可去这个网址看
 
 ## 案发现场：你是不是也遇到了这个"一秒功退"的画面？
 
 每次看视频正起劲，进度条一分钟不到，画面就突然停住，怎么点都不继续播放。
 
 这不是你的错，也不是家里的 WiFi 不行，而是 YouTube 针对第三方客户端的兼容性策略变化，导致视频流在一分钟左右中断。
+
+![](images/case-buffering.webp)
 
 本指南将手把手带你用最新的补丁工具，把"阵亡"的 YouTube 重新救活。
 
@@ -43,13 +45,19 @@ https://blog.zstarone.cc/posts/youtube-revanced-gmscore-spoof-video-streams-v2/ 
 1. **查看 Manager 推荐的版本号**
    打开 ReVanced Manager → Patcher（补丁器）→ Select an application（选择应用），看右上角推荐的目标版本（Suggested: vXX.XX.XX）。
 
+   ![](images/suggested-version.webp)
+
 2. **去 APKMirror 精准下载（避坑关键）**
    在 APKMirror 搜索刚才看到的版本号：
    - ❌ 千万别下：带 `bundle` 或 `APKs` 字样的组合包
    - ✅ 一定要下：`APK` 格式的纯净安装包
 
+   ![](images/apkmirror.webp)
+
 3. **打补丁**
    下载完成后回到 Manager，点击右下角 Storage（存储），导入下载好的 YouTube APK。
+
+   ![](images/import-apk.webp)
    进入补丁列表（Patches），除了默认勾选的选项，**必须新增勾选**：
    - GmsCore support（GmsCore 支持）
    - Spoof client（伪装客户端）
@@ -65,6 +73,8 @@ https://blog.zstarone.cc/posts/youtube-revanced-gmscore-spoof-video-streams-v2/ 
 
 1. 打开新安装的 YouTube ReVanced，依次进入 `Settings` → `ReVanced Settings` → 下拉找到 `Miscellaneous`（杂项）。
 2. 找到 **Spoof client** 选项，把 Default Client（默认客户端）改为 **Android VR**。
+
+   ![](images/spoof-streams.webp)
 3. 保存设置，强制杀掉后台并重启应用。
 4. 正常使用一段时间，观察是否恢复稳定播放。
 
